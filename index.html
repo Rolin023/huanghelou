@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黄鹤楼 - 诗句赏析系统</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .portal-header {
+            text-align: center;
+            padding: 50px 0 30px;
+            text-shadow: 0 2px 4px rgba(255, 255, 255, 0.8);
+        }
+        
+        .portal-header h1 {
+            font-size: 2.8rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        
+        .portal-header p {
+            color: #444; 
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">黄鹤楼赏析</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active">首页</a>
+            <a href="poem.html" class="nav-link">原文</a>
+            <a href="translation.html" class="nav-link">翻译</a>
+            <a href="interpretation.html" class="nav-link">解读</a>
+            <a href="ask.html" class="nav-link">解答</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="portal-header">
+            <h1>千古绝唱 · 黄鹤楼</h1>
+            <p>请点击黄鹤楼的每一层，开启诗词之旅</p>
+        </div>
+
+        <div class="tower-nav-container">
+            <img src="tower-nav.jpg" alt="黄鹤楼导航图" class="tower-img">
+            <a href="ask.html" class="tower-layer layer-1" title="点击进入：解答">
+                <span class="layer-text">诗词解答</span>
+            </a>
+            <a href="interpretation.html" class="tower-layer layer-2" title="点击进入：解读">
+                <span class="layer-text">深度解读</span>
+            </a>
+            <a href="translation.html" class="tower-layer layer-3" title="点击进入：翻译">
+                <span class="layer-text">诗词翻译</span>
+            </a>
+            <a href="poem.html" class="tower-layer layer-4" title="点击进入：原文">
+                <span class="layer-text">诗词原文</span>
+            </a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&nbsp;</p>
+    </footer>
+</body>
+</html>

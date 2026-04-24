@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黄鹤楼 - 诗词翻译</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .intro-text {
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .translation-container {
+            display: grid;
+            gap: 30px;
+        }
+        
+        .line-translation {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border-radius: var(--border-radius);
+            padding: 25px;
+            transition: all 0.3s ease;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .line-translation:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        .original-line {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            font-weight: bold;
+        }
+        
+        .modern-translation {
+            color: var(--dark-text);
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        
+        .word-explanation {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .word-explanation h4 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .keyword {
+            background: rgba(255, 255, 255, 0.4);
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin: 0 2px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        
+        .translation-notes {
+            margin-top: 40px;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">黄鹤楼赏析</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">首页</a>
+            <a href="poem.html" class="nav-link">原文</a>
+            <a href="translation.html" class="nav-link active">翻译</a>
+            <a href="interpretation.html" class="nav-link">解读</a>
+            <a href="ask.html" class="nav-link">解答</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2 class="section-title">诗词翻译</h2>
+            <p class="intro-text">逐句解析《黄鹤楼》的现代汉语翻译，包含关键词解释和意境分析。</p>
+            <div class="translation-container">
+                <div class="line-translation">
+                    <div class="original-line">昔人已乘黄鹤去，此地空余黄鹤楼。</div>
+                    <div class="modern-translation">
+                        <strong>现代文翻译：</strong>传说中的仙人早已乘着黄鹤飞走了，这里只留下一座空荡荡的黄鹤楼。
+                    </div>
+                    <div class="word-explanation">
+                        <h4>关键词解析</h4>
+                        <p><span class="keyword">昔人</span>：指传说中的仙人王子安或费祎。</p>
+                        <p><span class="keyword">黄鹤</span>：传说中仙人乘坐的仙鸟。</p>
+                        <p><span class="keyword">空余</span>：只剩下，强调人去楼空的寂寥感。</p>
+                    </div>
+                </div>
+                
+                <div class="line-translation">
+                    <div class="original-line">黄鹤一去不复返，白云千载空悠悠。</div>
+                    <div class="modern-translation">
+                        <strong>现代文翻译：</strong>黄鹤飞去再也没有回来，千百年来只有白云在天上悠悠飘荡。
+                    </div>
+                    <div class="word-explanation">
+                        <h4>关键词解析</h4>
+                        <p><span class="keyword">不复返</span>：不再回来，表达永恒性的消逝。</p>
+                        <p><span class="keyword">千载</span>：千年，极言时间之久。</p>
+                        <p><span class="keyword">空悠悠</span>：既形容白云的飘荡，也暗示心情的空寂。</p>
+                    </div>
+                </div>
+                
+                <div class="line-translation">
+                    <div class="original-line">晴川历历汉阳树，芳草萋萋鹦鹉洲。</div>
+                    <div class="modern-translation">
+                        <strong>现代文翻译：</strong>晴天里，汉阳的树木清晰可见，鹦鹉洲上的芳草长得茂盛繁密。
+                    </div>
+                    <div class="word-explanation">
+                        <h4>关键词解析</h4>
+                        <p><span class="keyword">晴川</span>：晴朗天空下的平川。</p>
+                        <p><span class="keyword">历历</span>：清晰分明的样子。</p>
+                        <p><span class="keyword">萋萋</span>：形容草木茂盛的样子。</p>
+                        <p><span class="keyword">鹦鹉洲</span>：长江中的小洲，因东汉祢衡作《鹦鹉赋》得名。</p>
+                    </div>
+                </div>
+                
+                <div class="line-translation">
+                    <div class="original-line">日暮乡关何处是？烟波江上使人愁。</div>
+                    <div class="modern-translation">
+                        <strong>现代文翻译：</strong>暮色苍茫，哪里是我的故乡？江面上烟波浩渺，使人心中涌起无限愁绪。
+                    </div>
+                    <div class="word-explanation">
+                        <h4>关键词解析</h4>
+                        <p><span class="keyword">乡关</span>：故乡，家乡。</p>
+                        <p><span class="keyword">烟波</span>：水波渺茫，看远处有如烟雾笼罩。</p>
+                        <p><span class="keyword">愁</span>：点明全诗的情感基调，乡愁。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&nbsp;</p>
+    </footer>
+</body>
+</html>
